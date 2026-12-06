@@ -469,3 +469,7 @@ Bu projenin mimarı, hayalperesti ve ilk kodu yazan geliştiricisi hakkında bil
 *"Yıldızlara ulaşamasan bile, ayakların yerden kesilir. Gözünü ufuktan ayırma. Kod sadece bir başlangıçtır."*
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
