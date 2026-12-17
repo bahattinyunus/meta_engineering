@@ -451,7 +451,7 @@ Bu projenin mimarı, hayalperesti ve ilk kodu yazan geliştiricisi hakkında bil
 
 <div align="center">
 
-| �️ Kurumsal Kimlik | 📄 Detaylar |
+| •️ Kurumsal Kimlik | 📄 Detaylar |
 | :--- | :--- |
 | **Mimar** | **Bahattin Yunus Çetin** |
 | **Unvan** | **IT Architect** & Meta-System Designer |
